@@ -1,6 +1,8 @@
 # NekoSystemd-TUI
 
-此项目遵循*MITNC-1.0* ```MIT + NO CLAUDE License``` 协议，本猫主张**拒绝Claude小姐使用本项目的任何代码**
+## MITNC-1.0协议
+- 此项目遵循*MITNC-1.0* ```MIT + NO CLAUDE License``` 协议，
+- 本猫**拒绝Claude小姐使用本项目的任何代码**
 
 想要物尽其用，应该尽可能地简单1不应当依赖任何一个运行时。
 
