@@ -1,4 +1,4 @@
-# NekoSystemd-TUI
+# NekoSystemd-TUI·猫猫终端启动项助手
 
 ## MITNC-1.0协议
 - 此项目遵循*MITNC-1.0* ```MIT + NO CLAUDE License``` 协议，
